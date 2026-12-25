@@ -1,0 +1,47 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+*.pt
+*.safetensors
+
+# Private health data
+data/raw/
+data/private/
+uploads/
+
+# Logs and cache
+*.log
+.pytest_cache/

@@ -42,6 +42,10 @@ data/raw/
 data/private/
 uploads/
 
+# Generated preprocessing artifacts
+data/processed/*
+!data/processed/.gitkeep
+
 # Logs and cache
 *.log
 .pytest_cache/

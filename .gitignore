@@ -49,3 +49,7 @@ data/processed/*
 # Logs and cache
 *.log
 .pytest_cache/
+
+# Generated model evaluation reports
+ml/reports/*
+!ml/reports/.gitkeep

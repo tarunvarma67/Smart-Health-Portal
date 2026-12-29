@@ -1,0 +1,13 @@
+{
+    "model_name": "Logistic Regression (Ablated)",
+    "model_version": "1.0.0",
+    "frozen_at_utc": "2026-12-29T16:01:50.891325+00:00",
+    "original_feature_count": 989,
+    "retained_feature_count": 974,
+    "class_count": 49,
+    "temperature": 1.0,
+    "model_sha256": "570760d5aa5f407fa99e9685d6da1adf4cbb73601b70a3c21adcc85d41169c26",
+    "selection_dataset": "validation",
+    "test_used_for_model_selection": false,
+    "status": "FROZEN_BEFORE_TEST_EVALUATION"
+}
